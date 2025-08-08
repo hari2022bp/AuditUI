@@ -1,0 +1,81 @@
+.security-text {
+    padding: 8px 15px;
+    color: #fff;
+    margin-right: 20px;
+    line-height: normal;
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 4px;
+}
+
+.custom-homepage .hm-section {
+    padding-top: 24px;
+}
+
+.security-text strong {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+}
+
+.security-text svg,
+.security-text img {
+    margin-right: 12px;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.security-text strong span {
+    width: 4px;
+    height: 4px;
+    background-color: #fff;
+    display: inline-block;
+    border-radius: 4px;
+    margin: 0 8px;
+}
+
+.scrolled .security-text {
+    border-color: #000000;
+    color: #000000;
+}
+
+.scrolled svg.main-svg {
+    display: none;
+}
+
+svg.scroll-svg {
+    display: none;
+}
+
+.scrolled svg.scroll-svg {
+    display: inline-block;
+}
+
+.custom-homepage .securitySection {
+    display: block !important;
+    border-radius: 4px;
+}
+
+.security-text.mobile {
+    background-color: #eff4fc !important;
+    margin-bottom: 50px;
+    color: #000;
+}
+
+.securitySection .desktop {
+    display: none !important;
+    background-color: #eff4fc !important;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 767px) {
+    .security-text strong {
+        flex: 1;
+    }
+    .security-text.mobile {
+        width: 100%;
+    }
+}
